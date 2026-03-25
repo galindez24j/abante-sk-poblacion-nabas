@@ -1,0 +1,63 @@
+Abante Sk Poblacion Nabas Website
+· html
+<head>
+    header img {
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Abante SK Poblacion Nabas Logo" />
+    <h1>Abante SK Poblacion Nabas</h1>
+    <p>Youth Empowerment • Community Growth</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="home">
+    <section>
+      <h2>Welcome</h2>
+      <p>Welcome to the official website of Abante SK Poblacion Nabas. We are committed to empowering the youth and building a stronger community.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>Abante SK Poblacion Nabas is dedicated to leadership, service, and youth development. We organize programs that uplift our barangay and encourage active participation.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li>Youth Leadership Training</li>
+        <li>Community Clean-up Drives</li>
+        <li>Sports Development Programs</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required /><br /><br />
+
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required /><br /><br />
+
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="4" required></textarea><br /><br />
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Abante SK Poblacion Nabas. All rights reserved.</p>
+  </footer>
+</body>
+</html>
